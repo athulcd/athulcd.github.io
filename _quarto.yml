@@ -1,9 +1,17 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - assets/*.webp
 
 website:
   title: "Athul Chakkithara Dharmarajan"
+  description: "PhD student in Mechanical Engineering at Purdue University, working on computational design, uncertainty quantification, and generative AI for engineering design."
+  site-url: https://athulcd.github.io
+  favicon: assets/favicon.png
+  open-graph: true
+  twitter-card:
+    card-style: summary
   navbar:
     left:
       - href: index.qmd
@@ -23,4 +31,4 @@ format:
   html:
     theme: cosmo
     css: styles.css
-    toc: true
+    toc: false

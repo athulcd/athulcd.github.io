@@ -1,27 +1,21 @@
 ---
 title: "CV"
+description: "Curriculum vitae of Athul Chakkithara Dharmarajan, PhD student in Mechanical Engineering at Purdue University."
+page-layout: full
 ---
 
-## Curriculum Vitae
+::: {.academic-layout}
+{{< include _includes/sidebar.html >}}
 
-### Education
+::: {.main-content}
+
+# Curriculum Vitae
+
+## Education
 
 - PhD, Mechanical Engineering, Purdue University, 2027 (Expected)
 - Master of Technology, IIT Bombay, 2022
 - Bachelor of Technology, IIT Bombay, 2022
 
-<!-- ### Academic Positions
-
-- Role, Department or Lab, Dates
-
-### Awards and Honors
-
-- Award name, Year
-
-### Teaching
-
-- Course or teaching role, Term
-
-### Service
-
-- Reviewer, committee, or outreach activity -->
+:::
+:::

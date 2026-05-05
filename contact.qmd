@@ -1,8 +1,15 @@
 ---
 title: "Contact"
+description: "Contact details and professional links for Athul Chakkithara Dharmarajan at Purdue University."
+page-layout: full
 ---
 
-## Contact
+::: {.academic-layout}
+{{< include _includes/sidebar.html >}}
+
+::: {.main-content}
+
+# Contact
 
 - Email: `achakkit@purdue.edu`
 - Office: ME 3179, School of Mechanical Engineering, Purdue University
@@ -15,6 +22,5 @@ title: "Contact"
 - [GitHub](https://github.com/athulcd)
 - [LinkedIn](https://www.linkedin.com/in/athulcd/)
 
-<!-- ## Office Hours
-
-Add office hours or a note about how you prefer to be contacted. -->
+:::
+:::
