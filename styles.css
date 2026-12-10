@@ -1,3 +1,23 @@
+/* Colors
+   Sidebar colors for light mode, with dark-mode values below. Quarto adds
+   .quarto-dark to the body when the dark theme (dark.scss) is active. */
+
+:root {
+  --profile-name-color: #343a40;
+  --profile-text-color: #495057;
+  --profile-icon-color: #6c757d;
+  --profile-hover-color: #2780e3;
+  --profile-photo-ring: #d9dee4;
+}
+
+body.quarto-dark {
+  --profile-name-color: #eceef0;
+  --profile-text-color: #b9bfc6;
+  --profile-icon-color: #8f969e;
+  --profile-hover-color: #6ea8f0;
+  --profile-photo-ring: #3a3f46;
+}
+
 /* Base */
 
 body {
@@ -76,16 +96,16 @@ body:has(.academic-layout) #title-block-header {
   border-radius: 50%;
   object-fit: cover;
   margin: 0;
-  border: 1px solid #d9dee4;
+  border: 1px solid var(--profile-photo-ring);
   padding: 5px;
-  background: #fff;
+  background: var(--bs-body-bg);
 }
 
 .profile-name {
   margin: 1.05rem 0 0.45rem;
   padding: 0;
   border: 0;
-  color: #343a40;
+  color: var(--profile-name-color);
   font-size: 1.05rem;
   font-weight: 700;
   line-height: 1.18;
@@ -93,7 +113,7 @@ body:has(.academic-layout) #title-block-header {
 
 .profile-affiliation {
   margin: 0;
-  color: #495057;
+  color: var(--profile-text-color);
   font-size: 0.85rem;
   line-height: 1.45;
 }
@@ -111,7 +131,7 @@ body:has(.academic-layout) #title-block-header {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
-  color: #495057;
+  color: var(--profile-text-color);
   font-size: 0.85rem;
   line-height: 1.25;
   text-decoration: none;
@@ -119,7 +139,7 @@ body:has(.academic-layout) #title-block-header {
 
 .profile-links a:hover,
 .profile-links a:focus {
-  color: #2780e3;
+  color: var(--profile-hover-color);
   text-decoration: underline;
 }
 
@@ -128,7 +148,7 @@ body:has(.academic-layout) #title-block-header {
   place-items: center;
   width: 1rem;
   min-width: 1rem;
-  color: #6c757d;
+  color: var(--profile-icon-color);
   font-size: 0.95rem;
   line-height: 1;
 }

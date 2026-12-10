@@ -1,0 +1,22 @@
+/*-- scss:defaults --*/
+
+// Dark mode: cosmo with a darker palette, so fonts and sizes match the
+// light theme. Quarto loads this on top of the light theme when the
+// visitor's device prefers dark (or they flip the navbar toggle).
+
+$body-bg: #1b1e22;
+$body-color: #d6dade;
+$body-emphasis-color: #f1f3f5;
+$body-secondary-bg: #24282d;
+$body-tertiary-bg: #202328;
+$border-color: #3a3f46;
+
+// Cosmo's blue, lightened enough to read on the dark background.
+$link-color: #6ea8f0;
+
+// Inline code (e.g. the email on the Contact page): the light theme's
+// dark purple is unreadable here, so use a lighter one.
+$code-color: #d2a8ff;
+
+$navbar-bg: #212428;
+$footer-bg: $body-bg;

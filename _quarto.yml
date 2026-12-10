@@ -29,6 +29,10 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: cosmo
+      dark: [cosmo, dark.scss]
+    # Follow the device's light/dark setting; the navbar toggle overrides it.
+    respect-user-color-scheme: true
     css: styles.css
     toc: false
